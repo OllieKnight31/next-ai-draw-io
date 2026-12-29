@@ -9,7 +9,7 @@ Next AI Draw.io 让您通过和 AI 对话来绘制和修改 draw.io 图表。您
 | 在哪里用 | 您会得到什么 | 从这里开始 |
 |---|---|---|
 | 在浏览器里 | next-ai-drawio.jiang.jp 上的编辑器。无需安装；填入自己的 API Key，就不受演示站每日额度的限制 | [打开编辑器](https://next-ai-drawio.jiang.jp/) |
-| 在桌面上 | 同一个应用，支持 Windows、macOS 和 Linux | [最新版本](https://github.com/OllieKnight31/next-ai-draw-io/releases/latest) |
+| 在桌面上 | 同一个应用，支持 Windows、macOS 和 Linux | [最新版本](https://github.com/DayuanJiang/next-ai-draw-io/releases/latest) |
 | 在 AI 代理里 | 一个 MCP 服务器：Claude Code、Cursor、Codex 和 VS Code 根据您项目里的文件，在您浏览器里的同一块画布上画图 | [在 Claude Code 里画 draw.io 图表](./claude-code.md) |
 
 ## 您可以做什么

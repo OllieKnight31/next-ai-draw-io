@@ -9,7 +9,7 @@ Next AI Draw.io draws and edits draw.io diagrams by chatting with an AI. You des
 | Where | What you get | Start here |
 |---|---|---|
 | In the browser | The editor at next-ai-drawio.jiang.jp. Nothing to install; add your own API key to lift the demo's daily limit | [Open the editor](https://next-ai-drawio.jiang.jp/) |
-| On your desktop | The same app for Windows, macOS and Linux | [Latest release](https://github.com/OllieKnight31/next-ai-draw-io/releases/latest) |
+| On your desktop | The same app for Windows, macOS and Linux | [Latest release](https://github.com/DayuanJiang/next-ai-draw-io/releases/latest) |
 | In your AI agent | An MCP server: Claude Code, Cursor, Codex and VS Code draw from your project's files on the same canvas, in your browser | [draw.io diagrams in Claude Code](./claude-code.md) |
 
 ## What you can do

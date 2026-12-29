@@ -13,7 +13,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Sponsor](https://img.shields.io/badge/Sponsor-❤-ea4aaa)](https://github.com/sponsors/DayuanJiang)
 
-[**العرض الحي**](https://next-ai-drawio.jiang.jp/) · [**التوثيق**](https://next-ai-drawio.jiang.jp/en/docs) · [**المعرض**](https://next-ai-drawio.jiang.jp/en/gallery) · [**تطبيق سطح المكتب**](https://github.com/OllieKnight31/next-ai-draw-io/releases) · [**خادم MCP**](https://next-ai-drawio.jiang.jp/en/mcp)
+[**العرض الحي**](https://next-ai-drawio.jiang.jp/) · [**التوثيق**](https://next-ai-drawio.jiang.jp/en/docs) · [**المعرض**](https://next-ai-drawio.jiang.jp/en/gallery) · [**تطبيق سطح المكتب**](https://github.com/DayuanJiang/next-ai-draw-io/releases) · [**خادم MCP**](https://next-ai-drawio.jiang.jp/en/mcp)
 
 </div>
 
@@ -107,7 +107,7 @@ https://github.com/user-attachments/assets/66b9f12f-219f-4d62-acc0-0725e6850eec
 
 ### تطبيق سطح المكتب
 
-نزّل برنامج التثبيت لنظام Windows أو macOS أو Linux من [صفحة الإصدارات](https://github.com/OllieKnight31/next-ai-draw-io/releases).
+نزّل برنامج التثبيت لنظام Windows أو macOS أو Linux من [صفحة الإصدارات](https://github.com/DayuanJiang/next-ai-draw-io/releases).
 
 ### داخل وكيل الذكاء الاصطناعي لديك (MCP)
 

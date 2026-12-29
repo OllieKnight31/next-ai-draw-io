@@ -11,7 +11,7 @@
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Sponsor](https://img.shields.io/badge/Sponsor-❤-ea4aaa)](https://github.com/sponsors/DayuanJiang)
 
-[**オンラインデモ**](https://next-ai-drawio.jiang.jp/) · [**ドキュメント**](https://next-ai-drawio.jiang.jp/ja/docs) · [**ギャラリー**](https://next-ai-drawio.jiang.jp/ja/gallery) · [**デスクトップアプリ**](https://github.com/OllieKnight31/next-ai-draw-io/releases) · [**MCP サーバー**](https://next-ai-drawio.jiang.jp/ja/mcp)
+[**オンラインデモ**](https://next-ai-drawio.jiang.jp/) · [**ドキュメント**](https://next-ai-drawio.jiang.jp/ja/docs) · [**ギャラリー**](https://next-ai-drawio.jiang.jp/ja/gallery) · [**デスクトップアプリ**](https://github.com/DayuanJiang/next-ai-draw-io/releases) · [**MCP サーバー**](https://next-ai-drawio.jiang.jp/ja/mcp)
 
 </div>
 
@@ -105,7 +105,7 @@ Web アプリ、Windows / macOS / Linux 向けデスクトップアプリ、そ�
 
 ### デスクトップアプリ
 
-[Releases ページ](https://github.com/OllieKnight31/next-ai-draw-io/releases) から Windows、macOS、Linux 向けのインストーラーをダウンロードしてください。
+[Releases ページ](https://github.com/DayuanJiang/next-ai-draw-io/releases) から Windows、macOS、Linux 向けのインストーラーをダウンロードしてください。
 
 ### AI エージェントから使う（MCP）
 
